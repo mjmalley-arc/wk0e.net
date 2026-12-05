@@ -1,75 +1,75 @@
 {
-  "generated": "2026-12-05T02:49:46Z",
+  "generated": "2026-12-05T11:41:17Z",
   "grid": "EN11xe",
   "payload": {
-    "fetched": "2026-12-05T02:49:45.816141+00:00",
-    "currentHourUTC": 2,
+    "fetched": "2026-12-05T11:41:17.311518+00:00",
+    "currentHourUTC": 11,
     "current": {
       "sfi": 122,
-      "ssn": 72,
-      "kp": 3,
+      "ssn": 74,
+      "kp": 1,
       "bz": null
     },
     "n0nbh": {
-      "xray": "B5.6",
+      "xray": "A0.0",
       "aIndex": "12",
-      "aurora": "5",
-      "solarWind": "596.4",
-      "magneticField": "-3.8",
+      "aurora": "3",
+      "solarWind": "481.8",
+      "magneticField": "-1.3",
       "geomag": "QUIET",
       "signalNoise": "S1-S2",
-      "updated": "05 Dec 2026 0226 GMT"
+      "updated": "05 Dec 2026 1126 GMT"
     },
     "paths": [
       {
-        "name": "South-Central",
-        "distance": 1224,
-        "muf": 15.5,
-        "luf": 1.7
-      },
-      {
         "name": "Northeast",
         "distance": 2068,
-        "muf": 13.8,
-        "luf": 1.4
-      },
-      {
-        "name": "Mid-Atlantic",
-        "distance": 1634,
-        "muf": 14,
-        "luf": 1.5
+        "muf": 10.3,
+        "luf": 2.1
       },
       {
         "name": "Southeast",
         "distance": 1318,
-        "muf": 14.5,
-        "luf": 1.6
+        "muf": 9.7,
+        "luf": 1.9
       },
       {
-        "name": "Mountain",
-        "distance": 774,
-        "muf": 14.7,
-        "luf": 1.9
+        "name": "South-Central",
+        "distance": 1224,
+        "muf": 9.3,
+        "luf": 1.7
       },
       {
         "name": "West Coast",
         "distance": 2287,
-        "muf": 17.5,
-        "luf": 2.2
+        "muf": 8.7,
+        "luf": 1.4
+      },
+      {
+        "name": "Mountain",
+        "distance": 774,
+        "muf": 8.3,
+        "luf": 1.6
+      },
+      {
+        "name": "Mid-Atlantic",
+        "distance": 1634,
+        "muf": 10,
+        "luf": 2
       },
       {
         "name": "Pacific NW",
         "distance": 2195,
-        "muf": 16.5,
-        "luf": 2.2
+        "muf": 8.3,
+        "luf": 1.4
       }
     ],
     "currentByBand": {
       "40m": 60,
-      "30m": 60,
-      "20m": 58,
-      "17m": 16,
-      "15m": 3,
+      "30m": 31,
+      "20m": 6,
+      "17m": 1,
+      "15m": 1,
       "12m": 1,
       "10m": 1
     },
@@ -259,28 +259,16 @@
     },
     "kpForecast": [
       {
-        "time": "2026-12-05T03:00:00",
-        "value": 3.67
-      },
-      {
-        "time": "2026-12-05T06:00:00",
-        "value": 4.67
-      },
-      {
-        "time": "2026-12-05T09:00:00",
-        "value": 3.67
-      },
-      {
         "time": "2026-12-05T12:00:00",
-        "value": 2.67
+        "value": 3
       },
       {
         "time": "2026-12-05T15:00:00",
-        "value": 2.33
+        "value": 4.67
       },
       {
         "time": "2026-12-05T18:00:00",
-        "value": 2.33
+        "value": 2.67
       },
       {
         "time": "2026-12-05T21:00:00",
@@ -357,7 +345,7 @@
     ],
     "potaCounts": {
       "40m": 4,
-      "30m": 1,
+      "30m": 0,
       "20m": 0,
       "17m": 0,
       "15m": 0,
@@ -366,16 +354,16 @@
     },
     "potaModes": {
       "40m": {
-        "CW": 1,
-        "SSB": 3,
-        "FT8": 0,
+        "CW": 0,
+        "SSB": 1,
+        "FT8": 3,
         "FT4": 0,
         "Other": 0
       },
       "30m": {
         "CW": 0,
         "SSB": 0,
-        "FT8": 1,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
@@ -419,7 +407,7 @@
     "scales": {
       "today": {
         "DateStamp": "2026-12-05",
-        "TimeStamp": "02:47:00",
+        "TimeStamp": "11:39:00",
         "R": {
           "Scale": "0",
           "Text": "none",
@@ -427,8 +415,8 @@
           "MajorProb": null
         },
         "S": {
-          "Scale": "0",
-          "Text": "none",
+          "Scale": null,
+          "Text": null,
           "Prob": null
         },
         "G": {
@@ -438,7 +426,7 @@
       },
       "tomorrow": {
         "DateStamp": "2026-12-05",
-        "TimeStamp": "02:47:00",
+        "TimeStamp": "11:39:00",
         "R": {
           "Scale": null,
           "Text": null,
@@ -476,7 +464,7 @@
       },
       "yesterday": {
         "DateStamp": "2026-12-04",
-        "TimeStamp": "02:47:00",
+        "TimeStamp": "11:39:00",
         "R": {
           "Scale": "0",
           "Text": "none",
