@@ -1,75 +1,75 @@
 {
-  "generated": "2026-12-06T02:11:40Z",
+  "generated": "2026-12-06T11:38:15Z",
   "grid": "EN11xe",
   "payload": {
-    "fetched": "2026-12-06T02:11:20.009647+00:00",
-    "currentHourUTC": 2,
+    "fetched": "2026-12-06T11:38:15.408911+00:00",
+    "currentHourUTC": 11,
     "current": {
       "sfi": 137,
-      "ssn": 72,
-      "kp": 2.67,
+      "ssn": 74,
+      "kp": 0.67,
       "bz": null
     },
     "n0nbh": {
-      "xray": "B9.2",
+      "xray": "B5.6",
       "aIndex": "9",
-      "aurora": "4",
-      "solarWind": "382.7",
-      "magneticField": "0.1",
-      "geomag": "UNSETTLD",
-      "signalNoise": "S2-S3",
-      "updated": "06 Dec 2026 0126 GMT"
+      "aurora": "3",
+      "solarWind": "365.7",
+      "magneticField": "-1.4",
+      "geomag": "VR QUIET",
+      "signalNoise": "S0-S1",
+      "updated": "06 Dec 2026 1127 GMT"
     },
     "paths": [
       {
         "name": "Northeast",
         "distance": 2068,
-        "muf": 14.5,
-        "luf": 1.7
-      },
-      {
-        "name": "Mountain",
-        "distance": 774,
-        "muf": 15.5,
-        "luf": 2.2
+        "muf": 10.8,
+        "luf": 2.1
       },
       {
         "name": "Southeast",
         "distance": 1318,
-        "muf": 15.2,
-        "luf": 1.8
+        "muf": 10.1,
+        "luf": 1.9
       },
       {
         "name": "South-Central",
         "distance": 1224,
-        "muf": 16.3,
-        "luf": 2
+        "muf": 9.6,
+        "luf": 1.7
       },
       {
         "name": "Mid-Atlantic",
         "distance": 1634,
-        "muf": 14.7,
-        "luf": 1.7
+        "muf": 10.4,
+        "luf": 2
+      },
+      {
+        "name": "Mountain",
+        "distance": 774,
+        "muf": 8.7,
+        "luf": 1.6
       },
       {
         "name": "West Coast",
         "distance": 2287,
-        "muf": 18.4,
-        "luf": 2.5
+        "muf": 9.1,
+        "luf": 1.4
       },
       {
         "name": "Pacific NW",
         "distance": 2195,
-        "muf": 17.3,
-        "luf": 2.5
+        "muf": 8.6,
+        "luf": 1.4
       }
     ],
     "currentByBand": {
       "40m": 60,
-      "30m": 60,
-      "20m": 60,
-      "17m": 24,
-      "15m": 6,
+      "30m": 39,
+      "20m": 7,
+      "17m": 1,
+      "15m": 1,
       "12m": 1,
       "10m": 1
     },
@@ -259,20 +259,36 @@
     },
     "kpForecast": [
       {
-        "time": "2026-12-07T00:00:00",
+        "time": "2026-12-06T12:00:00",
+        "value": 2
+      },
+      {
+        "time": "2026-12-06T15:00:00",
+        "value": 1.67
+      },
+      {
+        "time": "2026-12-06T18:00:00",
         "value": 2.67
+      },
+      {
+        "time": "2026-12-06T21:00:00",
+        "value": 2.67
+      },
+      {
+        "time": "2026-12-07T00:00:00",
+        "value": 3
       },
       {
         "time": "2026-12-07T03:00:00",
-        "value": 2.67
+        "value": 2.33
       },
       {
         "time": "2026-12-07T06:00:00",
-        "value": 2.67
+        "value": 2.33
       },
       {
         "time": "2026-12-07T09:00:00",
-        "value": 2.33
+        "value": 2
       },
       {
         "time": "2026-12-07T12:00:00",
@@ -280,15 +296,15 @@
       },
       {
         "time": "2026-12-07T15:00:00",
-        "value": 1.67
+        "value": 1
       },
       {
         "time": "2026-12-07T18:00:00",
-        "value": 2
+        "value": 2.33
       },
       {
         "time": "2026-12-07T21:00:00",
-        "value": 2.67
+        "value": 2
       },
       {
         "time": "2026-12-08T00:00:00",
@@ -312,7 +328,7 @@
       },
       {
         "time": "2026-12-08T15:00:00",
-        "value": 1.67
+        "value": 1
       },
       {
         "time": "2026-12-08T18:00:00",
@@ -328,9 +344,9 @@
       }
     ],
     "potaCounts": {
-      "40m": 2,
+      "40m": 1,
       "30m": 0,
-      "20m": 5,
+      "20m": 0,
       "17m": 0,
       "15m": 0,
       "12m": 0,
@@ -338,9 +354,9 @@
     },
     "potaModes": {
       "40m": {
-        "CW": 2,
+        "CW": 0,
         "SSB": 0,
-        "FT8": 0,
+        "FT8": 1,
         "FT4": 0,
         "Other": 0
       },
@@ -352,9 +368,9 @@
         "Other": 0
       },
       "20m": {
-        "CW": 1,
-        "SSB": 1,
-        "FT8": 3,
+        "CW": 0,
+        "SSB": 0,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
@@ -391,7 +407,7 @@
     "scales": {
       "today": {
         "DateStamp": "2026-12-06",
-        "TimeStamp": "02:09:00",
+        "TimeStamp": "11:37:00",
         "R": {
           "Scale": "0",
           "Text": "none",
@@ -410,11 +426,11 @@
       },
       "tomorrow": {
         "DateStamp": "2026-12-06",
-        "TimeStamp": "02:09:00",
+        "TimeStamp": "11:37:00",
         "R": {
           "Scale": null,
           "Text": null,
-          "MinorProb": "10",
+          "MinorProb": "15",
           "MajorProb": "1"
         },
         "S": {
@@ -433,7 +449,7 @@
         "R": {
           "Scale": null,
           "Text": null,
-          "MinorProb": "10",
+          "MinorProb": "15",
           "MajorProb": "1"
         },
         "S": {
@@ -448,7 +464,7 @@
       },
       "yesterday": {
         "DateStamp": "2026-12-05",
-        "TimeStamp": "02:09:00",
+        "TimeStamp": "11:37:00",
         "R": {
           "Scale": "0",
           "Text": "none",
@@ -467,7 +483,18 @@
       }
     },
     "flareAlert": null,
-    "sun": {},
+    "sun": {
+      "sunrise": "2026-12-06T13:35:16+00:00",
+      "sunset": "2026-12-06T22:55:18+00:00",
+      "solar_noon": "2026-12-06T18:15:17+00:00",
+      "day_length": 33602,
+      "civil_twilight_begin": "2026-12-06T13:04:29+00:00",
+      "civil_twilight_end": "2026-12-06T23:26:06+00:00",
+      "nautical_twilight_begin": "2026-12-06T12:30:01+00:00",
+      "nautical_twilight_end": "2026-12-07T00:00:33+00:00",
+      "astronomical_twilight_begin": "2026-12-06T11:56:39+00:00",
+      "astronomical_twilight_end": "2026-12-07T00:33:56+00:00"
+    },
     "forecast3day": ":Product: 3-Day Forecast\n:Issued: 2026 Dec 06 0030 UTC\n# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center\n#\nA. NOAA Geomagnetic Activity Observation and Forecast\n\nThe greatest observed 3 hr Kp over the past 24 hours was 3 (below NOAA\nScale levels).\nThe greatest expected 3 hr Kp for Dec 06-Dec 08 2026 is 3.67 (below NOAA\nScale levels).\n\nNOAA Kp index breakdown Dec 06-Dec 08 2026\n\n             Dec 06       Dec 07       Dec 08\n00-03UT       3.00         2.67         2.00         \n03-06UT       3.67         2.67         2.67         \n06-09UT       2.67         2.67         2.67         \n09-12UT       2.67         2.33         2.33         \n12-15UT       2.33         1.67         2.00         \n15-18UT       2.00         1.67         1.67         \n18-21UT       1.67         2.00         1.67         \n21-00UT       2.67         2.67         2.00         \n\nRationale: No G1 (Minor) or greater geomagnetic storms are expected. No\nsignificant transient or recurrent solar wind features are forecast.\n\nB. NOAA Solar Radiation Activity Observation and Forecast\n\nSolar radiation, as observed by NOAA GOES-18 over the past 24 hours, was\nbelow S-scale storm level thresholds.\n\nSolar Radiation Storm Forecast for Dec 06-Dec 08 2026\n\n              Dec 06  Dec 07  Dec 08\nS1 or greater    1%      1%      1%\n\nRationale: No S1 (Minor) or greater solar radiation storms are expected.\nNo significant active region activity favorable for radiation storm\nproduction is forecast.\n\nC. NOAA Radio Blackout Activity and Forecast\n\nNo radio blackouts were observed over the past 24 hours.\n\nRadio Blackout Forecast for Dec 06-Dec 08 2026\n\n              Dec 06        Dec 07        Dec 08\nR1-R2           10%           10%           10%\nR3 or greater    1%            1%            1%\n\nRationale: No R1 (Minor) or greater radio blackouts are expected. No\nsignificant active region flare activity is forecast.\n"
   }
 }
