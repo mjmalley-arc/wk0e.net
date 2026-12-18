@@ -1,75 +1,75 @@
 {
-  "generated": "2026-12-18T17:34:58Z",
+  "generated": "2026-12-18T21:46:48Z",
   "grid": "EN11xe",
   "payload": {
-    "fetched": "2026-12-18T17:34:57.625204+00:00",
-    "currentHourUTC": 17,
+    "fetched": "2026-12-18T21:46:47.777266+00:00",
+    "currentHourUTC": 21,
     "current": {
       "sfi": 86,
       "ssn": 55,
-      "kp": 0.67,
+      "kp": 0,
       "bz": null
     },
     "n0nbh": {
       "xray": "B1.3",
-      "aIndex": "5",
-      "aurora": "1",
-      "solarWind": "331.3",
-      "magneticField": "-0.5",
-      "geomag": "INACTIVE",
+      "aIndex": "4",
+      "aurora": "2",
+      "solarWind": "307.4",
+      "magneticField": "-2.3",
+      "geomag": "VR QUIET",
       "signalNoise": "S0-S1",
-      "updated": "18 Dec 2026 1636 GMT"
+      "updated": "18 Dec 2026 2136 GMT"
     },
     "paths": [
       {
         "name": "Northeast",
         "distance": 2068,
-        "muf": 16.6,
-        "luf": 2.7
-      },
-      {
-        "name": "Mid-Atlantic",
-        "distance": 1634,
-        "muf": 16.3,
-        "luf": 2.7
+        "muf": 17.4,
+        "luf": 2.5
       },
       {
         "name": "Southeast",
         "distance": 1318,
-        "muf": 16.1,
-        "luf": 2.7
-      },
-      {
-        "name": "West Coast",
-        "distance": 2287,
-        "muf": 15.2,
-        "luf": 2.5
-      },
-      {
-        "name": "Mountain",
-        "distance": 774,
-        "muf": 14.3,
+        "muf": 17.5,
         "luf": 2.6
       },
       {
-        "name": "Pacific NW",
-        "distance": 2195,
-        "muf": 14.5,
+        "name": "Mid-Atlantic",
+        "distance": 1634,
+        "muf": 17.3,
         "luf": 2.6
       },
       {
         "name": "South-Central",
         "distance": 1224,
-        "muf": 15.8,
-        "luf": 2.6
+        "muf": 17.9,
+        "luf": 2.7
+      },
+      {
+        "name": "West Coast",
+        "distance": 2287,
+        "muf": 18.5,
+        "luf": 2.9
+      },
+      {
+        "name": "Mountain",
+        "distance": 774,
+        "muf": 16.5,
+        "luf": 2.8
+      },
+      {
+        "name": "Pacific NW",
+        "distance": 2195,
+        "muf": 17.5,
+        "luf": 2.9
       }
     ],
     "currentByBand": {
-      "40m": 48,
-      "30m": 54,
+      "40m": 50,
+      "30m": 55,
       "20m": 57,
-      "17m": 17,
-      "15m": 4,
+      "17m": 40,
+      "15m": 10,
       "12m": 1,
       "10m": 1
     },
@@ -259,14 +259,6 @@
     },
     "kpForecast": [
       {
-        "time": "2026-12-18T18:00:00",
-        "value": 1.67
-      },
-      {
-        "time": "2026-12-18T21:00:00",
-        "value": 2.33
-      },
-      {
         "time": "2026-12-19T00:00:00",
         "value": 2.33
       },
@@ -336,48 +328,48 @@
       }
     ],
     "potaCounts": {
-      "40m": 5,
-      "30m": 3,
-      "20m": 49,
-      "17m": 5,
-      "15m": 3,
+      "40m": 13,
+      "30m": 4,
+      "20m": 44,
+      "17m": 3,
+      "15m": 2,
       "12m": 0,
-      "10m": 0
+      "10m": 1
     },
     "potaModes": {
       "40m": {
-        "CW": 1,
-        "SSB": 3,
-        "FT8": 1,
+        "CW": 4,
+        "SSB": 7,
+        "FT8": 2,
         "FT4": 0,
         "Other": 0
       },
       "30m": {
-        "CW": 3,
+        "CW": 0,
         "SSB": 0,
-        "FT8": 0,
+        "FT8": 4,
         "FT4": 0,
         "Other": 0
       },
       "20m": {
-        "CW": 14,
-        "SSB": 28,
-        "FT8": 3,
-        "FT4": 4,
+        "CW": 10,
+        "SSB": 24,
+        "FT8": 7,
+        "FT4": 3,
         "Other": 0
       },
       "17m": {
-        "CW": 1,
-        "SSB": 4,
-        "FT8": 0,
+        "CW": 0,
+        "SSB": 2,
+        "FT8": 1,
         "FT4": 0,
         "Other": 0
       },
       "15m": {
-        "CW": 0,
-        "SSB": 0,
-        "FT8": 2,
-        "FT4": 1,
+        "CW": 1,
+        "SSB": 1,
+        "FT8": 0,
+        "FT4": 0,
         "Other": 0
       },
       "12m": {
@@ -389,7 +381,7 @@
       },
       "10m": {
         "CW": 0,
-        "SSB": 0,
+        "SSB": 1,
         "FT8": 0,
         "FT4": 0,
         "Other": 0
@@ -399,7 +391,7 @@
     "scales": {
       "today": {
         "DateStamp": "2026-12-18",
-        "TimeStamp": "17:32:00",
+        "TimeStamp": "21:43:00",
         "R": {
           "Scale": "0",
           "Text": "none",
@@ -418,7 +410,7 @@
       },
       "tomorrow": {
         "DateStamp": "2026-12-18",
-        "TimeStamp": "17:32:00",
+        "TimeStamp": "21:43:00",
         "R": {
           "Scale": null,
           "Text": null,
@@ -456,7 +448,7 @@
       },
       "yesterday": {
         "DateStamp": "2026-12-17",
-        "TimeStamp": "17:32:00",
+        "TimeStamp": "21:43:00",
         "R": {
           "Scale": "0",
           "Text": "none",
