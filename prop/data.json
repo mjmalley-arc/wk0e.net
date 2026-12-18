@@ -1,75 +1,75 @@
 {
-  "generated": "2026-12-18T00:20:14Z",
+  "generated": "2026-12-18T09:20:09Z",
   "grid": "EN11xe",
   "payload": {
-    "fetched": "2026-12-18T00:20:13.856461+00:00",
-    "currentHourUTC": 0,
+    "fetched": "2026-12-18T09:20:09.399098+00:00",
+    "currentHourUTC": 9,
     "current": {
       "sfi": 86,
-      "ssn": 30,
+      "ssn": 31,
       "kp": 0,
       "bz": null
     },
     "n0nbh": {
-      "xray": "B1.4",
+      "xray": "B2.0",
       "aIndex": "5",
       "aurora": "2",
-      "solarWind": "367.9",
-      "magneticField": "3.9",
-      "geomag": "INACTIVE",
+      "solarWind": "348.1",
+      "magneticField": "0.3",
+      "geomag": "VR QUIET",
       "signalNoise": "S0-S1",
-      "updated": "17 Dec 2026 2335 GMT"
+      "updated": "18 Dec 2026 0835 GMT"
     },
     "paths": [
       {
         "name": "Northeast",
         "distance": 2068,
-        "muf": 14.5,
-        "luf": 1.9
-      },
-      {
-        "name": "Southeast",
-        "distance": 1318,
-        "muf": 15,
-        "luf": 2
+        "muf": 7.2,
+        "luf": 1
       },
       {
         "name": "Mid-Atlantic",
         "distance": 1634,
-        "muf": 14.6,
-        "luf": 1.9
+        "muf": 7.1,
+        "luf": 1
       },
       {
-        "name": "South-Central",
-        "distance": 1224,
-        "muf": 15.7,
-        "luf": 2.2
-      },
-      {
-        "name": "West Coast",
-        "distance": 2287,
-        "muf": 17.1,
-        "luf": 2.5
+        "name": "Southeast",
+        "distance": 1318,
+        "muf": 7,
+        "luf": 0.9
       },
       {
         "name": "Mountain",
         "distance": 774,
-        "muf": 14.8,
-        "luf": 2.3
+        "muf": 6.4,
+        "luf": 0.7
+      },
+      {
+        "name": "West Coast",
+        "distance": 2287,
+        "muf": 7.1,
+        "luf": 0.6
+      },
+      {
+        "name": "South-Central",
+        "distance": 1224,
+        "muf": 6.9,
+        "luf": 0.8
       },
       {
         "name": "Pacific NW",
         "distance": 2195,
-        "muf": 16.1,
-        "luf": 2.5
+        "muf": 6.7,
+        "luf": 0.6
       }
     ],
     "currentByBand": {
-      "40m": 60,
-      "30m": 60,
-      "20m": 60,
-      "17m": 16,
-      "15m": 3,
+      "40m": 47,
+      "30m": 11,
+      "20m": 1,
+      "17m": 1,
+      "15m": 1,
       "12m": 1,
       "10m": 1
     },
@@ -259,18 +259,6 @@
     },
     "kpForecast": [
       {
-        "time": "2026-12-18T03:00:00",
-        "value": 2.67
-      },
-      {
-        "time": "2026-12-18T06:00:00",
-        "value": 2.33
-      },
-      {
-        "time": "2026-12-18T09:00:00",
-        "value": 2
-      },
-      {
         "time": "2026-12-18T12:00:00",
         "value": 2
       },
@@ -356,40 +344,40 @@
       }
     ],
     "potaCounts": {
-      "40m": 8,
-      "30m": 3,
-      "20m": 8,
-      "17m": 2,
+      "40m": 0,
+      "30m": 0,
+      "20m": 0,
+      "17m": 0,
       "15m": 0,
       "12m": 0,
       "10m": 0
     },
     "potaModes": {
       "40m": {
-        "CW": 1,
-        "SSB": 6,
-        "FT8": 1,
+        "CW": 0,
+        "SSB": 0,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
       "30m": {
-        "CW": 1,
+        "CW": 0,
         "SSB": 0,
-        "FT8": 2,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
       "20m": {
-        "CW": 3,
-        "SSB": 2,
-        "FT8": 3,
+        "CW": 0,
+        "SSB": 0,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
       "17m": {
         "CW": 0,
         "SSB": 0,
-        "FT8": 2,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
@@ -415,22 +403,11 @@
         "Other": 0
       }
     },
-    "en11Spots": [
-      {
-        "activator": "WB0RLJ",
-        "frequency": "14032.5",
-        "mode": "CW",
-        "ref": "US-4011",
-        "name": "Chalco Hills State Recreation Area",
-        "comments": "QRT - Thanks & good luck, hunters!!  Back tomorrow\u2026 73",
-        "spotTime": "2026-12-18T00:03:51",
-        "grid": "EN11we"
-      }
-    ],
+    "en11Spots": [],
     "scales": {
       "today": {
         "DateStamp": "2026-12-18",
-        "TimeStamp": "00:18:00",
+        "TimeStamp": "09:17:00",
         "R": {
           "Scale": "0",
           "Text": "none",
@@ -449,7 +426,7 @@
       },
       "tomorrow": {
         "DateStamp": "2026-12-18",
-        "TimeStamp": "00:18:00",
+        "TimeStamp": "09:17:00",
         "R": {
           "Scale": null,
           "Text": null,
@@ -487,7 +464,7 @@
       },
       "yesterday": {
         "DateStamp": "2026-12-17",
-        "TimeStamp": "00:18:00",
+        "TimeStamp": "09:17:00",
         "R": {
           "Scale": "0",
           "Text": "none",
@@ -518,6 +495,6 @@
       "astronomical_twilight_begin": "2026-12-18T12:05:06+00:00",
       "astronomical_twilight_end": "2026-12-19T00:36:39+00:00"
     },
-    "forecast3day": ":Product: 3-Day Forecast\n:Issued: 2026 Dec 17 1230 UTC\n# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center\n#\nA. NOAA Geomagnetic Activity Observation and Forecast\n\nThe greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA\nScale levels).\nThe greatest expected 3 hr Kp for Dec 17-Dec 19 2026 is 3.67 (below NOAA\nScale levels).\n\nNOAA Kp index breakdown Dec 17-Dec 19 2026\n\n             Dec 17       Dec 18       Dec 19\n00-03UT       1.67         2.67         2.33         \n03-06UT       1.33         2.67         2.67         \n06-09UT       1.33         2.33         2.33         \n09-12UT       3.67         2.00         2.00         \n12-15UT       2.67         2.00         2.00         \n15-18UT       2.00         2.33         2.00         \n18-21UT       2.00         2.67         2.00         \n21-00UT       3.00         2.33         3.33         \n\nRationale: No G1 (Minor) or greater geomagnetic storms are expected\nthrough 19 Dec, though a negative polarity high speed stream is\nanticipated to begin onset late 17 Dec or early 18 Dec.\n\nB. NOAA Solar Radiation Activity Observation and Forecast\n\nSolar radiation, as observed by NOAA GOES-18 over the past 24 hours, was\nbelow S-scale storm level thresholds.\n\nSolar Radiation Storm Forecast for Dec 17-Dec 19 2026\n\n              Dec 17  Dec 18  Dec 19\nS1 or greater    1%      1%      1%\n\nRationale: No S1 (Minor) or greater solar radiation storms are expected\nthrough 19 Dec.\n\nC. NOAA Radio Blackout Activity and Forecast\n\nNo radio blackouts were observed over the past 24 hours.\n\nRadio Blackout Forecast for Dec 17-Dec 19 2026\n\n              Dec 17        Dec 18        Dec 19\nR1-R2            5%            5%            5%\nR3 or greater    1%            1%            1%\n\nRationale: No R1 (Minor) or greater radio blackouts are expected through\n19 Dec.\n"
+    "forecast3day": ":Product: 3-Day Forecast\n:Issued: 2026 Dec 18 0030 UTC\n# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center\n#\nA. NOAA Geomagnetic Activity Observation and Forecast\n\nThe greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA\nScale levels).\nThe greatest expected 3 hr Kp for Dec 18-Dec 20 2026 is 5.00 (NOAA Scale\nG1).\n\nNOAA Kp index breakdown Dec 18-Dec 20 2026\n\n             Dec 18       Dec 19       Dec 20\n00-03UT       2.67         2.33         3.33         \n03-06UT       2.67         2.67         5.00 (G1)    \n06-09UT       2.33         2.33         4.67 (G1)    \n09-12UT       2.00         2.00         4.33         \n12-15UT       2.00         2.00         3.67         \n15-18UT       2.33         2.00         3.33         \n18-21UT       2.67         2.00         2.33         \n21-00UT       2.33         3.33         2.67         \n\nRationale: Isolated G1 (Minor) geomagnetic storm periods are likely on\n20 Dec due to negative polarity CH HSS and the anticipated arrival of\nthe 17 Dec CME.\n\nB. NOAA Solar Radiation Activity Observation and Forecast\n\nSolar radiation, as observed by NOAA GOES-18 over the past 24 hours, was\nbelow S-scale storm level thresholds.\n\nSolar Radiation Storm Forecast for Dec 18-Dec 20 2026\n\n              Dec 18  Dec 19  Dec 20\nS1 or greater    1%      1%      1%\n\nRationale: No S1 (Minor) or greater solar radiation storms are expected.\nNo significant active region activity favorable for radiation storm\nproduction is forecast.\n\nC. NOAA Radio Blackout Activity and Forecast\n\nNo radio blackouts were observed over the past 24 hours.\n\nRadio Blackout Forecast for Dec 18-Dec 20 2026\n\n              Dec 18        Dec 19        Dec 20\nR1-R2            1%            1%            1%\nR3 or greater    1%            1%            1%\n\nRationale: No R1 (Minor) or greater radio blackouts are expected. No\nsignificant active region flare activity is forecast.\n"
   }
 }
