@@ -1,75 +1,75 @@
 {
-  "generated": "2026-12-18T21:46:48Z",
+  "generated": "2026-12-19T04:42:53Z",
   "grid": "EN11xe",
   "payload": {
-    "fetched": "2026-12-18T21:46:47.777266+00:00",
-    "currentHourUTC": 21,
+    "fetched": "2026-12-19T04:42:53.196100+00:00",
+    "currentHourUTC": 4,
     "current": {
       "sfi": 86,
       "ssn": 55,
-      "kp": 0,
+      "kp": 0.67,
       "bz": null
     },
     "n0nbh": {
-      "xray": "B1.3",
+      "xray": "B1.1",
       "aIndex": "4",
-      "aurora": "2",
-      "solarWind": "307.4",
-      "magneticField": "-2.3",
-      "geomag": "VR QUIET",
+      "aurora": "1",
+      "solarWind": "315.4",
+      "magneticField": "-1.1",
+      "geomag": "INACTIVE",
       "signalNoise": "S0-S1",
-      "updated": "18 Dec 2026 2136 GMT"
+      "updated": "19 Dec 2026 0437 GMT"
     },
     "paths": [
       {
         "name": "Northeast",
         "distance": 2068,
-        "muf": 17.4,
-        "luf": 2.5
-      },
-      {
-        "name": "Southeast",
-        "distance": 1318,
-        "muf": 17.5,
-        "luf": 2.6
+        "muf": 9.1,
+        "luf": 0.5
       },
       {
         "name": "Mid-Atlantic",
         "distance": 1634,
-        "muf": 17.3,
-        "luf": 2.6
+        "muf": 9.2,
+        "luf": 0.6
+      },
+      {
+        "name": "Southeast",
+        "distance": 1318,
+        "muf": 9.5,
+        "luf": 0.6
       },
       {
         "name": "South-Central",
         "distance": 1224,
-        "muf": 17.9,
-        "luf": 2.7
-      },
-      {
-        "name": "West Coast",
-        "distance": 2287,
-        "muf": 18.5,
-        "luf": 2.9
+        "muf": 10.2,
+        "luf": 0.7
       },
       {
         "name": "Mountain",
         "distance": 774,
-        "muf": 16.5,
-        "luf": 2.8
+        "muf": 9.8,
+        "luf": 0.7
       },
       {
         "name": "Pacific NW",
         "distance": 2195,
-        "muf": 17.5,
-        "luf": 2.9
+        "muf": 11,
+        "luf": 0.9
+      },
+      {
+        "name": "West Coast",
+        "distance": 2287,
+        "muf": 11.8,
+        "luf": 0.9
       }
     ],
     "currentByBand": {
-      "40m": 50,
-      "30m": 55,
-      "20m": 57,
-      "17m": 40,
-      "15m": 10,
+      "40m": 60,
+      "30m": 44,
+      "20m": 8,
+      "17m": 1,
+      "15m": 1,
       "12m": 1,
       "10m": 1
     },
@@ -259,36 +259,28 @@
     },
     "kpForecast": [
       {
-        "time": "2026-12-19T00:00:00",
-        "value": 2.33
-      },
-      {
-        "time": "2026-12-19T03:00:00",
-        "value": 2.67
-      },
-      {
         "time": "2026-12-19T06:00:00",
-        "value": 2.33
+        "value": 1.67
       },
       {
         "time": "2026-12-19T09:00:00",
-        "value": 2
+        "value": 1
       },
       {
         "time": "2026-12-19T12:00:00",
-        "value": 2
+        "value": 1
       },
       {
         "time": "2026-12-19T15:00:00",
-        "value": 2
+        "value": 0.67
       },
       {
         "time": "2026-12-19T18:00:00",
-        "value": 2
+        "value": 0.67
       },
       {
         "time": "2026-12-19T21:00:00",
-        "value": 3.33
+        "value": 1.67
       },
       {
         "time": "2026-12-20T00:00:00",
@@ -325,49 +317,81 @@
       {
         "time": "2026-12-21T00:00:00",
         "value": 4.67
+      },
+      {
+        "time": "2026-12-21T03:00:00",
+        "value": 4.67
+      },
+      {
+        "time": "2026-12-21T06:00:00",
+        "value": 3.67
+      },
+      {
+        "time": "2026-12-21T09:00:00",
+        "value": 3.67
+      },
+      {
+        "time": "2026-12-21T12:00:00",
+        "value": 3.67
+      },
+      {
+        "time": "2026-12-21T15:00:00",
+        "value": 3.33
+      },
+      {
+        "time": "2026-12-21T18:00:00",
+        "value": 3.33
+      },
+      {
+        "time": "2026-12-21T21:00:00",
+        "value": 3.33
+      },
+      {
+        "time": "2026-12-22T00:00:00",
+        "value": 3.33
       }
     ],
     "potaCounts": {
-      "40m": 13,
-      "30m": 4,
-      "20m": 44,
-      "17m": 3,
-      "15m": 2,
+      "40m": 0,
+      "30m": 0,
+      "20m": 1,
+      "17m": 0,
+      "15m": 0,
       "12m": 0,
-      "10m": 1
+      "10m": 0
     },
     "potaModes": {
       "40m": {
-        "CW": 4,
-        "SSB": 7,
-        "FT8": 2,
+        "CW": 0,
+        "SSB": 0,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
       "30m": {
         "CW": 0,
         "SSB": 0,
-        "FT8": 4,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
       "20m": {
-        "CW": 10,
-        "SSB": 24,
-        "FT8": 7,
-        "FT4": 3,
+        "CW": 0,
+        "SSB": 1,
+        "FT8": 0,
+        "FT4": 0,
         "Other": 0
       },
       "17m": {
         "CW": 0,
-        "SSB": 2,
-        "FT8": 1,
+        "SSB": 0,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
       "15m": {
-        "CW": 1,
-        "SSB": 1,
+        "CW": 0,
+        "SSB": 0,
         "FT8": 0,
         "FT4": 0,
         "Other": 0
@@ -381,7 +405,7 @@
       },
       "10m": {
         "CW": 0,
-        "SSB": 1,
+        "SSB": 0,
         "FT8": 0,
         "FT4": 0,
         "Other": 0
@@ -390,8 +414,8 @@
     "en11Spots": [],
     "scales": {
       "today": {
-        "DateStamp": "2026-12-18",
-        "TimeStamp": "21:43:00",
+        "DateStamp": "2026-12-19",
+        "TimeStamp": "04:41:00",
         "R": {
           "Scale": "0",
           "Text": "none",
@@ -409,8 +433,8 @@
         }
       },
       "tomorrow": {
-        "DateStamp": "2026-12-18",
-        "TimeStamp": "21:43:00",
+        "DateStamp": "2026-12-19",
+        "TimeStamp": "04:41:00",
         "R": {
           "Scale": null,
           "Text": null,
@@ -428,7 +452,7 @@
         }
       },
       "dayAfter": {
-        "DateStamp": "2026-12-19",
+        "DateStamp": "2026-12-20",
         "TimeStamp": "00:00:00",
         "R": {
           "Scale": null,
@@ -442,13 +466,13 @@
           "Prob": "1"
         },
         "G": {
-          "Scale": "0",
-          "Text": "none"
+          "Scale": "1",
+          "Text": "minor"
         }
       },
       "yesterday": {
-        "DateStamp": "2026-12-17",
-        "TimeStamp": "21:43:00",
+        "DateStamp": "2026-12-18",
+        "TimeStamp": "04:41:00",
         "R": {
           "Scale": "0",
           "Text": "none",
@@ -468,17 +492,17 @@
     },
     "flareAlert": null,
     "sun": {
-      "sunrise": "2026-12-18T13:44:33+00:00",
-      "sunset": "2026-12-18T22:57:12+00:00",
-      "solar_noon": "2026-12-18T18:20:52+00:00",
-      "day_length": 33159,
-      "civil_twilight_begin": "2026-12-18T13:13:25+00:00",
-      "civil_twilight_end": "2026-12-18T23:28:19+00:00",
-      "nautical_twilight_begin": "2026-12-18T12:38:41+00:00",
-      "nautical_twilight_end": "2026-12-19T00:03:04+00:00",
-      "astronomical_twilight_begin": "2026-12-18T12:05:06+00:00",
-      "astronomical_twilight_end": "2026-12-19T00:36:39+00:00"
+      "sunrise": "2026-12-19T13:45:08+00:00",
+      "sunset": "2026-12-19T22:57:36+00:00",
+      "solar_noon": "2026-12-19T18:21:22+00:00",
+      "day_length": 33148,
+      "civil_twilight_begin": "2026-12-19T13:14:00+00:00",
+      "civil_twilight_end": "2026-12-19T23:28:44+00:00",
+      "nautical_twilight_begin": "2026-12-19T12:39:15+00:00",
+      "nautical_twilight_end": "2026-12-20T00:03:29+00:00",
+      "astronomical_twilight_begin": "2026-12-19T12:05:39+00:00",
+      "astronomical_twilight_end": "2026-12-20T00:37:04+00:00"
     },
-    "forecast3day": ":Product: 3-Day Forecast\n:Issued: 2026 Dec 18 1230 UTC\n# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center\n#\nA. NOAA Geomagnetic Activity Observation and Forecast\n\nThe greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA\nScale levels).\nThe greatest expected 3 hr Kp for Dec 18-Dec 20 2026 is 5.00 (NOAA Scale\nG1).\n\nNOAA Kp index breakdown Dec 18-Dec 20 2026\n\n             Dec 18       Dec 19       Dec 20\n00-03UT       0.33         2.33         3.33         \n03-06UT       1.00         2.67         5.00 (G1)    \n06-09UT       1.67         2.33         4.67 (G1)    \n09-12UT       2.00         2.00         4.33         \n12-15UT       2.00         2.00         3.67         \n15-18UT       2.33         2.00         3.33         \n18-21UT       2.67         2.00         2.33         \n21-00UT       2.33         3.33         2.67         \n\nRationale: Isolated G1 (Minor) geomagnetic storm periods are likely on\n20 Dec due to negative polarity CH HSS and the anticipated arrival of\nthe 17 Dec CME.\n\nB. NOAA Solar Radiation Activity Observation and Forecast\n\nSolar radiation, as observed by NOAA GOES-18 over the past 24 hours, was\nbelow S-scale storm level thresholds.\n\nSolar Radiation Storm Forecast for Dec 18-Dec 20 2026\n\n              Dec 18  Dec 19  Dec 20\nS1 or greater    1%      1%      1%\n\nRationale: No S1 (Minor) or greater solar radiation storms are expected.\nNo significant active region activity favorable for radiation storm\nproduction is forecast.\n\nC. NOAA Radio Blackout Activity and Forecast\n\nNo radio blackouts were observed over the past 24 hours.\n\nRadio Blackout Forecast for Dec 18-Dec 20 2026\n\n              Dec 18        Dec 19        Dec 20\nR1-R2            1%            1%            1%\nR3 or greater    1%            1%            1%\n\nRationale: No R1 (Minor) or greater radio blackouts are expected. No\nsignificant active region flare activity is forecast.\n"
+    "forecast3day": ":Product: 3-Day Forecast\n:Issued: 2026 Dec 19 0030 UTC\n# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center\n#\nA. NOAA Geomagnetic Activity Observation and Forecast\n\nThe greatest observed 3 hr Kp over the past 24 hours was 2 (below NOAA\nScale levels).\nThe greatest expected 3 hr Kp for Dec 19-Dec 21 2026 is 5.00 (NOAA Scale\nG1).\n\nNOAA Kp index breakdown Dec 19-Dec 21 2026\n\n             Dec 19       Dec 20       Dec 21\n00-03UT       1.00         3.33         4.67 (G1)    \n03-06UT       2.00         2.33         4.67 (G1)    \n06-09UT       1.67         2.67         3.67         \n09-12UT       1.00         3.33         3.67         \n12-15UT       1.00         3.67         3.67         \n15-18UT       0.67         4.33         3.33         \n18-21UT       0.67         4.67 (G1)    3.33         \n21-00UT       1.67         5.00 (G1)    3.33         \n\nRationale: Periods of G1 (Minor) geomagnetic storming are likely 20-21\nDec due to the anticipated arrival of the 17 Dec CME.\n\nB. NOAA Solar Radiation Activity Observation and Forecast\n\nSolar radiation, as observed by NOAA GOES-18 over the past 24 hours, was\nbelow S-scale storm level thresholds.\n\nSolar Radiation Storm Forecast for Dec 19-Dec 21 2026\n\n              Dec 19  Dec 20  Dec 21\nS1 or greater    1%      1%      1%\n\nRationale: No S1 (Minor) or greater solar radiation storms are expected.\nNo significant active region activity favorable for radiation storm\nproduction is forecast.\n\nC. NOAA Radio Blackout Activity and Forecast\n\nNo radio blackouts were observed over the past 24 hours.\n\nRadio Blackout Forecast for Dec 19-Dec 21 2026\n\n              Dec 19        Dec 20        Dec 21\nR1-R2            1%            1%            1%\nR3 or greater    1%            1%            1%\n\nRationale: No R1 (Minor) or greater radio blackouts are expected. No\nsignificant active region flare activity is forecast.\n"
   }
 }
