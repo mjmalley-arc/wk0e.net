@@ -1,75 +1,75 @@
 {
-  "generated": "2026-12-26T00:59:52Z",
+  "generated": "2026-12-26T09:37:43Z",
   "grid": "EN11xe",
   "payload": {
-    "fetched": "2026-12-26T00:59:52.670769+00:00",
-    "currentHourUTC": 0,
+    "fetched": "2026-12-26T09:37:43.268556+00:00",
+    "currentHourUTC": 9,
     "current": {
       "sfi": 96,
-      "ssn": 24,
+      "ssn": 25,
       "kp": 0,
       "bz": null
     },
     "n0nbh": {
-      "xray": "B6.7",
+      "xray": "B6.1",
       "aIndex": "14",
       "aurora": "2",
-      "solarWind": "560.2",
-      "magneticField": "2.5",
-      "geomag": "UNSETTLD",
-      "signalNoise": "S2-S3",
-      "updated": "26 Dec 2026 0050 GMT"
+      "solarWind": "454.4",
+      "magneticField": "-0.2",
+      "geomag": "VR QUIET",
+      "signalNoise": "S0-S1",
+      "updated": "26 Dec 2026 0849 GMT"
     },
     "paths": [
       {
         "name": "Northeast",
         "distance": 2068,
-        "muf": 15.4,
-        "luf": 2.2
-      },
-      {
-        "name": "Southeast",
-        "distance": 1318,
-        "muf": 15.9,
-        "luf": 2.3
+        "muf": 7.5,
+        "luf": 1
       },
       {
         "name": "Mid-Atlantic",
         "distance": 1634,
-        "muf": 15.5,
-        "luf": 2.2
+        "muf": 7.4,
+        "luf": 1
+      },
+      {
+        "name": "Southeast",
+        "distance": 1318,
+        "muf": 7.3,
+        "luf": 0.9
       },
       {
         "name": "Mountain",
         "distance": 774,
-        "muf": 15.7,
-        "luf": 2.7
-      },
-      {
-        "name": "Pacific NW",
-        "distance": 2195,
-        "muf": 17.1,
-        "luf": 2.9
-      },
-      {
-        "name": "South-Central",
-        "distance": 1224,
-        "muf": 16.7,
-        "luf": 2.5
+        "muf": 6.6,
+        "luf": 0.8
       },
       {
         "name": "West Coast",
         "distance": 2287,
-        "muf": 18.2,
-        "luf": 2.9
+        "muf": 7.4,
+        "luf": 0.6
+      },
+      {
+        "name": "South-Central",
+        "distance": 1224,
+        "muf": 7.2,
+        "luf": 0.8
+      },
+      {
+        "name": "Pacific NW",
+        "distance": 2195,
+        "muf": 7,
+        "luf": 0.7
       }
     ],
     "currentByBand": {
-      "40m": 68,
-      "30m": 68,
-      "20m": 68,
-      "17m": 28,
-      "15m": 6,
+      "40m": 63,
+      "30m": 12,
+      "20m": 1,
+      "17m": 1,
+      "15m": 1,
       "12m": 1,
       "10m": 1
     },
@@ -259,20 +259,8 @@
     },
     "kpForecast": [
       {
-        "time": "2026-12-26T03:00:00",
-        "value": 4
-      },
-      {
-        "time": "2026-12-26T06:00:00",
-        "value": 3
-      },
-      {
-        "time": "2026-12-26T09:00:00",
-        "value": 2.67
-      },
-      {
         "time": "2026-12-26T12:00:00",
-        "value": 2.33
+        "value": 2
       },
       {
         "time": "2026-12-26T15:00:00",
@@ -356,9 +344,9 @@
       }
     ],
     "potaCounts": {
-      "40m": 7,
+      "40m": 2,
       "30m": 0,
-      "20m": 2,
+      "20m": 0,
       "17m": 0,
       "15m": 0,
       "12m": 0,
@@ -366,9 +354,9 @@
     },
     "potaModes": {
       "40m": {
-        "CW": 1,
-        "SSB": 1,
-        "FT8": 5,
+        "CW": 0,
+        "SSB": 0,
+        "FT8": 2,
         "FT4": 0,
         "Other": 0
       },
@@ -380,9 +368,9 @@
         "Other": 0
       },
       "20m": {
-        "CW": 1,
+        "CW": 0,
         "SSB": 0,
-        "FT8": 1,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
@@ -419,7 +407,7 @@
     "scales": {
       "today": {
         "DateStamp": "2026-12-26",
-        "TimeStamp": "00:59:00",
+        "TimeStamp": "09:35:00",
         "R": {
           "Scale": "0",
           "Text": "none",
@@ -438,7 +426,7 @@
       },
       "tomorrow": {
         "DateStamp": "2026-12-26",
-        "TimeStamp": "00:59:00",
+        "TimeStamp": "09:35:00",
         "R": {
           "Scale": null,
           "Text": null,
@@ -461,7 +449,7 @@
         "R": {
           "Scale": null,
           "Text": null,
-          "MinorProb": "10",
+          "MinorProb": "5",
           "MajorProb": "1"
         },
         "S": {
@@ -476,7 +464,7 @@
       },
       "yesterday": {
         "DateStamp": "2026-12-25",
-        "TimeStamp": "00:59:00",
+        "TimeStamp": "09:35:00",
         "R": {
           "Scale": "0",
           "Text": "none",
