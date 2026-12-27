@@ -1,76 +1,76 @@
 {
-  "generated": "2026-12-27T12:56:00Z",
+  "generated": "2026-12-27T19:31:10Z",
   "grid": "EN11xe",
   "payload": {
-    "fetched": "2026-12-27T12:56:00.009384+00:00",
-    "currentHourUTC": 12,
+    "fetched": "2026-12-27T19:31:10.464399+00:00",
+    "currentHourUTC": 19,
     "current": {
       "sfi": 92,
       "ssn": 51,
-      "kp": 0,
+      "kp": 0.33,
       "bz": null
     },
     "n0nbh": {
-      "xray": "B7.5",
+      "xray": "B4.3",
       "aIndex": "5",
       "aurora": "2",
-      "solarWind": "418.1",
-      "magneticField": "4.3",
+      "solarWind": "438.3",
+      "magneticField": "-1.6",
       "geomag": "VR QUIET",
       "signalNoise": "S0-S1",
-      "updated": "27 Dec 2026 1250 GMT"
+      "updated": "27 Dec 2026 1850 GMT"
     },
     "paths": [
       {
         "name": "Northeast",
         "distance": 2068,
-        "muf": 10.8,
-        "luf": 2.2
-      },
-      {
-        "name": "Mid-Atlantic",
-        "distance": 1634,
-        "muf": 10.5,
-        "luf": 2.1
+        "muf": 19.3,
+        "luf": 3.2
       },
       {
         "name": "Southeast",
         "distance": 1318,
-        "muf": 10.2,
-        "luf": 2
+        "muf": 19,
+        "luf": 3.2
+      },
+      {
+        "name": "Mid-Atlantic",
+        "distance": 1634,
+        "muf": 19,
+        "luf": 3.2
       },
       {
         "name": "South-Central",
         "distance": 1224,
-        "muf": 9.7,
-        "luf": 1.8
-      },
-      {
-        "name": "Mountain",
-        "distance": 774,
-        "muf": 8.7,
-        "luf": 1.7
+        "muf": 19,
+        "luf": 3.2
       },
       {
         "name": "Pacific NW",
         "distance": 2195,
-        "muf": 8.6,
-        "luf": 1.5
+        "muf": 18,
+        "luf": 3.3
+      },
+      {
+        "name": "Mountain",
+        "distance": 774,
+        "muf": 17.4,
+        "luf": 3.3
       },
       {
         "name": "West Coast",
         "distance": 2287,
-        "muf": 9,
-        "luf": 1.5
+        "muf": 19,
+        "luf": 3.3
       }
     ],
     "currentByBand": {
-      "40m": 68,
-      "30m": 43,
-      "20m": 7,
-      "17m": 1,
-      "15m": 1,
-      "12m": 1,
+      "40m": 56,
+      "30m": 63,
+      "20m": 65,
+      "17m": 59,
+      "15m": 21,
+      "12m": 4,
       "10m": 1
     },
     "avgGrid": {
@@ -259,48 +259,40 @@
     },
     "kpForecast": [
       {
-        "time": "2026-12-27T15:00:00",
-        "value": 2.33
-      },
-      {
-        "time": "2026-12-27T18:00:00",
-        "value": 3
-      },
-      {
         "time": "2026-12-27T21:00:00",
         "value": 3.67
       },
       {
         "time": "2026-12-28T00:00:00",
-        "value": 2.33
-      },
-      {
-        "time": "2026-12-28T03:00:00",
-        "value": 2.67
-      },
-      {
-        "time": "2026-12-28T06:00:00",
-        "value": 2.67
-      },
-      {
-        "time": "2026-12-28T09:00:00",
-        "value": 2
-      },
-      {
-        "time": "2026-12-28T12:00:00",
-        "value": 1
-      },
-      {
-        "time": "2026-12-28T15:00:00",
         "value": 1.67
       },
       {
+        "time": "2026-12-28T03:00:00",
+        "value": 1.33
+      },
+      {
+        "time": "2026-12-28T06:00:00",
+        "value": 1.33
+      },
+      {
+        "time": "2026-12-28T09:00:00",
+        "value": 1.33
+      },
+      {
+        "time": "2026-12-28T12:00:00",
+        "value": 1.33
+      },
+      {
+        "time": "2026-12-28T15:00:00",
+        "value": 1.33
+      },
+      {
         "time": "2026-12-28T18:00:00",
-        "value": 2
+        "value": 1.67
       },
       {
         "time": "2026-12-28T21:00:00",
-        "value": 2.33
+        "value": 1.67
       },
       {
         "time": "2026-12-29T00:00:00",
@@ -340,47 +332,47 @@
       }
     ],
     "potaCounts": {
-      "40m": 9,
-      "30m": 0,
-      "20m": 2,
-      "17m": 0,
-      "15m": 0,
+      "40m": 24,
+      "30m": 5,
+      "20m": 63,
+      "17m": 9,
+      "15m": 6,
       "12m": 0,
-      "10m": 0
+      "10m": 1
     },
     "potaModes": {
       "40m": {
-        "CW": 2,
-        "SSB": 5,
+        "CW": 7,
+        "SSB": 15,
         "FT8": 2,
         "FT4": 0,
         "Other": 0
       },
       "30m": {
-        "CW": 0,
+        "CW": 3,
         "SSB": 0,
-        "FT8": 0,
+        "FT8": 2,
         "FT4": 0,
         "Other": 0
       },
       "20m": {
-        "CW": 0,
-        "SSB": 2,
-        "FT8": 0,
-        "FT4": 0,
+        "CW": 14,
+        "SSB": 33,
+        "FT8": 9,
+        "FT4": 7,
         "Other": 0
       },
       "17m": {
-        "CW": 0,
-        "SSB": 0,
+        "CW": 3,
+        "SSB": 6,
         "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
       "15m": {
-        "CW": 0,
-        "SSB": 0,
-        "FT8": 0,
+        "CW": 2,
+        "SSB": 3,
+        "FT8": 1,
         "FT4": 0,
         "Other": 0
       },
@@ -392,7 +384,7 @@
         "Other": 0
       },
       "10m": {
-        "CW": 0,
+        "CW": 1,
         "SSB": 0,
         "FT8": 0,
         "FT4": 0,
@@ -403,7 +395,7 @@
     "scales": {
       "today": {
         "DateStamp": "2026-12-27",
-        "TimeStamp": "12:53:00",
+        "TimeStamp": "19:29:00",
         "R": {
           "Scale": "0",
           "Text": "none",
@@ -422,7 +414,7 @@
       },
       "tomorrow": {
         "DateStamp": "2026-12-27",
-        "TimeStamp": "12:53:00",
+        "TimeStamp": "19:29:00",
         "R": {
           "Scale": null,
           "Text": null,
@@ -460,7 +452,7 @@
       },
       "yesterday": {
         "DateStamp": "2026-12-26",
-        "TimeStamp": "12:53:00",
+        "TimeStamp": "19:29:00",
         "R": {
           "Scale": "0",
           "Text": "none",
