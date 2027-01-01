@@ -1,76 +1,76 @@
 {
-  "generated": "2026-12-31T21:16:25Z",
+  "generated": "2027-01-01T06:12:55Z",
   "grid": "EN11xe",
   "payload": {
-    "fetched": "2026-12-31T21:16:25.027316+00:00",
-    "currentHourUTC": 21,
+    "fetched": "2027-01-01T06:12:55.382897+00:00",
+    "currentHourUTC": 6,
     "current": {
-      "sfi": 111,
+      "sfi": 113,
       "ssn": 74,
       "kp": 0,
       "bz": null
     },
     "n0nbh": {
-      "xray": "B7.1",
-      "aIndex": "20",
-      "aurora": "2",
-      "solarWind": "655.2",
-      "magneticField": "0.3",
-      "geomag": "UNSETTLD",
-      "signalNoise": "S2-S3",
-      "updated": "31 Dec 2026 2050 GMT"
+      "xray": "B6.7",
+      "aIndex": "16",
+      "aurora": "4",
+      "solarWind": "583.5",
+      "magneticField": "3.7",
+      "geomag": "QUIET",
+      "signalNoise": "S1-S2",
+      "updated": "01 Jan 2027 0550 GMT"
     },
     "paths": [
       {
         "name": "Northeast",
         "distance": 2068,
-        "muf": 19.9,
-        "luf": 3.7
-      },
-      {
-        "name": "Mountain",
-        "distance": 774,
-        "muf": 18.9,
-        "luf": 4.1
+        "muf": 8,
+        "luf": 0.7
       },
       {
         "name": "Southeast",
         "distance": 1318,
-        "muf": 20.1,
-        "luf": 3.8
+        "muf": 8.3,
+        "luf": 0.6
       },
       {
         "name": "South-Central",
         "distance": 1224,
-        "muf": 20.5,
-        "luf": 3.9
+        "muf": 8.8,
+        "luf": 0.6
       },
       {
         "name": "Mid-Atlantic",
         "distance": 1634,
-        "muf": 19.8,
-        "luf": 3.8
+        "muf": 8.1,
+        "luf": 0.6
       },
       {
         "name": "West Coast",
         "distance": 2287,
-        "muf": 21.1,
-        "luf": 4.2
+        "muf": 10.1,
+        "luf": 0.7
+      },
+      {
+        "name": "Mountain",
+        "distance": 774,
+        "muf": 8.4,
+        "luf": 0.7
       },
       {
         "name": "Pacific NW",
         "distance": 2195,
-        "muf": 20,
-        "luf": 4.3
+        "muf": 9.4,
+        "luf": 0.7
       }
     ],
     "currentByBand": {
-      "40m": 58,
-      "30m": 64,
-      "20m": 66,
-      "17m": 67,
-      "15m": 39,
-      "12m": 9,
+      "40m": 68,
+      "30m": 26,
+      "20m": 4,
+      "17m": 1,
+      "15m": 1,
+      "12m": 1,
       "10m": 1
     },
     "avgGrid": {
@@ -89,15 +89,15 @@
         "11": 68,
         "12": 68,
         "13": 68,
-        "14": 65,
-        "15": 61,
-        "16": 58,
-        "17": 56,
+        "14": 66,
+        "15": 62,
+        "16": 59,
+        "17": 57,
         "18": 55,
-        "19": 55,
-        "20": 56,
-        "21": 58,
-        "22": 62,
+        "19": 56,
+        "20": 57,
+        "21": 59,
+        "22": 63,
         "23": 66
       },
       "30m": {
@@ -106,22 +106,22 @@
         "2": 68,
         "3": 68,
         "4": 68,
-        "5": 46,
+        "5": 42,
         "6": 26,
         "7": 15,
         "8": 13,
         "9": 13,
         "10": 14,
-        "11": 26,
+        "11": 25,
         "12": 50,
         "13": 68,
         "14": 67,
         "15": 65,
-        "16": 63,
-        "17": 62,
+        "16": 64,
+        "17": 63,
         "18": 62,
         "19": 62,
-        "20": 62,
+        "20": 63,
         "21": 64,
         "22": 65,
         "23": 67
@@ -129,7 +129,7 @@
       "20m": {
         "0": 68,
         "1": 68,
-        "2": 55,
+        "2": 52,
         "3": 33,
         "4": 15,
         "5": 8,
@@ -140,23 +140,23 @@
         "10": 2,
         "11": 5,
         "12": 8,
-        "13": 16,
-        "14": 37,
-        "15": 55,
+        "13": 15,
+        "14": 36,
+        "15": 54,
         "16": 66,
         "17": 65,
         "18": 65,
         "19": 65,
-        "20": 65,
+        "20": 66,
         "21": 66,
         "22": 67,
-        "23": 67
+        "23": 68
       },
       "17m": {
-        "0": 44,
-        "1": 26,
-        "2": 12,
-        "3": 5,
+        "0": 43,
+        "1": 25,
+        "2": 11,
+        "3": 4,
         "4": 2,
         "5": 1,
         "6": 1,
@@ -167,20 +167,20 @@
         "11": 1,
         "12": 1,
         "13": 2,
-        "14": 6,
-        "15": 13,
-        "16": 26,
-        "17": 51,
+        "14": 5,
+        "15": 12,
+        "16": 25,
+        "17": 47,
         "18": 59,
         "19": 66,
-        "20": 66,
+        "20": 67,
         "21": 67,
         "22": 67,
-        "23": 61
+        "23": 58
       },
       "15m": {
-        "0": 13,
-        "1": 6,
+        "0": 12,
+        "1": 5,
         "2": 2,
         "3": 1,
         "4": 1,
@@ -196,13 +196,13 @@
         "14": 1,
         "15": 3,
         "16": 6,
-        "17": 14,
-        "18": 24,
-        "19": 33,
-        "20": 37,
+        "17": 13,
+        "18": 23,
+        "19": 32,
+        "20": 36,
         "21": 39,
-        "22": 35,
-        "23": 21
+        "22": 31,
+        "23": 20
       },
       "12m": {
         "0": 2,
@@ -223,11 +223,11 @@
         "15": 1,
         "16": 1,
         "17": 2,
-        "18": 5,
+        "18": 4,
         "19": 7,
         "20": 8,
         "21": 9,
-        "22": 8,
+        "22": 7,
         "23": 4
       },
       "10m": {
@@ -258,18 +258,6 @@
       }
     },
     "kpForecast": [
-      {
-        "time": "2027-01-01T00:00:00",
-        "value": 4.33
-      },
-      {
-        "time": "2027-01-01T03:00:00",
-        "value": 5
-      },
-      {
-        "time": "2027-01-01T06:00:00",
-        "value": 4.33
-      },
       {
         "time": "2027-01-01T09:00:00",
         "value": 3.67
@@ -325,94 +313,105 @@
       {
         "time": "2027-01-03T00:00:00",
         "value": 2
+      },
+      {
+        "time": "2027-01-03T03:00:00",
+        "value": 2
+      },
+      {
+        "time": "2027-01-03T06:00:00",
+        "value": 2
+      },
+      {
+        "time": "2027-01-03T09:00:00",
+        "value": 2
+      },
+      {
+        "time": "2027-01-03T12:00:00",
+        "value": 2
+      },
+      {
+        "time": "2027-01-03T15:00:00",
+        "value": 2
+      },
+      {
+        "time": "2027-01-03T18:00:00",
+        "value": 2
+      },
+      {
+        "time": "2027-01-03T21:00:00",
+        "value": 3.33
+      },
+      {
+        "time": "2027-01-04T00:00:00",
+        "value": 2.33
       }
     ],
     "potaCounts": {
-      "40m": 26,
-      "30m": 3,
-      "20m": 68,
-      "17m": 9,
-      "15m": 7,
-      "12m": 1,
-      "10m": 2
+      "40m": 3,
+      "30m": 0,
+      "20m": 0,
+      "17m": 0,
+      "15m": 0,
+      "12m": 0,
+      "10m": 0
     },
     "potaModes": {
       "40m": {
-        "CW": 6,
-        "SSB": 14,
-        "FT8": 6,
+        "CW": 0,
+        "SSB": 0,
+        "FT8": 3,
         "FT4": 0,
         "Other": 0
       },
       "30m": {
-        "CW": 1,
+        "CW": 0,
         "SSB": 0,
-        "FT8": 2,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
       "20m": {
-        "CW": 18,
-        "SSB": 30,
-        "FT8": 10,
-        "FT4": 9,
-        "Other": 1
+        "CW": 0,
+        "SSB": 0,
+        "FT8": 0,
+        "FT4": 0,
+        "Other": 0
       },
       "17m": {
-        "CW": 2,
-        "SSB": 4,
-        "FT8": 3,
+        "CW": 0,
+        "SSB": 0,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
       "15m": {
         "CW": 0,
-        "SSB": 2,
-        "FT8": 5,
+        "SSB": 0,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
       "12m": {
         "CW": 0,
         "SSB": 0,
-        "FT8": 1,
+        "FT8": 0,
         "FT4": 0,
         "Other": 0
       },
       "10m": {
         "CW": 0,
-        "SSB": 2,
+        "SSB": 0,
         "FT8": 0,
         "FT4": 0,
         "Other": 0
       }
     },
-    "en11Spots": [
-      {
-        "activator": "WK0E",
-        "frequency": "7054",
-        "mode": "CW",
-        "ref": "US-5650",
-        "name": "Louisville State Recreation Area",
-        "comments": "QRT - cold fingers",
-        "spotTime": "2026-12-31T20:50:35",
-        "grid": "EN11va"
-      },
-      {
-        "activator": "WB0RLJ",
-        "frequency": "18082.5",
-        "mode": "CW",
-        "ref": "US-4011",
-        "name": "Chalco Hills State Recreation Area",
-        "comments": "",
-        "spotTime": "2026-12-31T21:16:06",
-        "grid": "EN11we"
-      }
-    ],
+    "en11Spots": [],
     "scales": {
       "today": {
-        "DateStamp": "2026-12-31",
-        "TimeStamp": "21:13:00",
+        "DateStamp": "2027-01-01",
+        "TimeStamp": "06:10:00",
         "R": {
           "Scale": "0",
           "Text": "none",
@@ -430,8 +429,8 @@
         }
       },
       "tomorrow": {
-        "DateStamp": "2026-12-31",
-        "TimeStamp": "21:13:00",
+        "DateStamp": "2027-01-01",
+        "TimeStamp": "06:10:00",
         "R": {
           "Scale": null,
           "Text": null,
@@ -444,12 +443,12 @@
           "Prob": "1"
         },
         "G": {
-          "Scale": "1",
-          "Text": "minor"
+          "Scale": "0",
+          "Text": "none"
         }
       },
       "dayAfter": {
-        "DateStamp": "2027-01-01",
+        "DateStamp": "2027-01-02",
         "TimeStamp": "00:00:00",
         "R": {
           "Scale": null,
@@ -463,13 +462,13 @@
           "Prob": "1"
         },
         "G": {
-          "Scale": "1",
-          "Text": "minor"
+          "Scale": "0",
+          "Text": "none"
         }
       },
       "yesterday": {
-        "DateStamp": "2026-12-30",
-        "TimeStamp": "21:13:00",
+        "DateStamp": "2026-12-31",
+        "TimeStamp": "06:10:00",
         "R": {
           "Scale": "0",
           "Text": "none",
@@ -489,17 +488,17 @@
     },
     "flareAlert": null,
     "sun": {
-      "sunrise": "2026-12-31T13:49:25+00:00",
-      "sunset": "2026-12-31T23:05:07+00:00",
-      "solar_noon": "2026-12-31T18:27:16+00:00",
-      "day_length": 33342,
-      "civil_twilight_begin": "2026-12-31T13:18:26+00:00",
-      "civil_twilight_end": "2026-12-31T23:36:06+00:00",
-      "nautical_twilight_begin": "2026-12-31T12:43:49+00:00",
-      "nautical_twilight_end": "2027-01-01T00:10:43+00:00",
-      "astronomical_twilight_begin": "2026-12-31T12:10:19+00:00",
-      "astronomical_twilight_end": "2027-01-01T00:44:13+00:00"
+      "sunrise": "2027-01-01T13:49:32+00:00",
+      "sunset": "2027-01-01T23:05:56+00:00",
+      "solar_noon": "2027-01-01T18:27:44+00:00",
+      "day_length": 33384,
+      "civil_twilight_begin": "2027-01-01T13:18:35+00:00",
+      "civil_twilight_end": "2027-01-01T23:36:53+00:00",
+      "nautical_twilight_begin": "2027-01-01T12:43:59+00:00",
+      "nautical_twilight_end": "2027-01-02T00:11:29+00:00",
+      "astronomical_twilight_begin": "2027-01-01T12:10:31+00:00",
+      "astronomical_twilight_end": "2027-01-02T00:44:57+00:00"
     },
-    "forecast3day": ":Product: 3-Day Forecast\n:Issued: 2026 Dec 31 1230 UTC\n# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center\n#\nA. NOAA Geomagnetic Activity Observation and Forecast\n\nThe greatest observed 3 hr Kp over the past 24 hours was 4 (below NOAA\nScale levels).\nThe greatest expected 3 hr Kp for Dec 31-Jan 02 2027 is 5.00 (NOAA Scale\nG1).\n\nNOAA Kp index breakdown Dec 31-Jan 02 2027\n\n             Dec 31       Jan 01       Jan 02\n00-03UT       3.33         4.33         3.33         \n03-06UT       3.33         5.00 (G1)    2.67         \n06-09UT       2.33         4.33         2.33         \n09-12UT       3.67         3.67         1.67         \n12-15UT       2.33         2.33         2.33         \n15-18UT       2.33         2.33         2.33         \n18-21UT       2.33         2.00         2.00         \n21-00UT       4.00         2.33         2.00         \n\nRationale: G1 (Minor) or greater geomagnetic storms are likely on 31 Dec\n- 01 Jan in response to CH HSS influences.\n\nB. NOAA Solar Radiation Activity Observation and Forecast\n\nSolar radiation, as observed by NOAA GOES-18 over the past 24 hours, was\nbelow S-scale storm level thresholds.\n\nSolar Radiation Storm Forecast for Dec 31-Jan 02 2027\n\n              Dec 31  Jan 01  Jan 02\nS1 or greater    1%      1%      1%\n\nRationale: No S1 (Minor) or greater solar radiation storms are expected.\nNo significant active region activity favorable for radiation storm\nproduction is forecast.\n\nC. NOAA Radio Blackout Activity and Forecast\n\nNo radio blackouts were observed over the past 24 hours.\n\nRadio Blackout Forecast for Dec 31-Jan 02 2027\n\n              Dec 31        Jan 01        Jan 02\nR1-R2            5%            5%            5%\nR3 or greater    1%            1%            1%\n\nRationale: No R1 (Minor) or greater radio blackouts are expected. No\nsignificant active region flare activity is forecast.\n"
+    "forecast3day": ":Product: 3-Day Forecast\n:Issued: 2027 Jan 01 0030 UTC\n# Prepared by the U.S. Dept. of Commerce, NOAA, Space Weather Prediction Center\n#\nA. NOAA Geomagnetic Activity Observation and Forecast\n\nThe greatest observed 3 hr Kp over the past 24 hours was 4 (below NOAA\nScale levels).\nThe greatest expected 3 hr Kp for Jan 01-Jan 03 2027 is 5.00 (NOAA Scale\nG1).\n\nNOAA Kp index breakdown Jan 01-Jan 03 2027\n\n             Jan 01       Jan 02       Jan 03\n00-03UT       4.33         3.33         2.00         \n03-06UT       5.00 (G1)    2.67         2.00         \n06-09UT       4.33         2.33         2.00         \n09-12UT       3.67         1.67         2.00         \n12-15UT       2.33         2.33         2.00         \n15-18UT       2.33         2.33         2.00         \n18-21UT       2.00         2.00         2.00         \n21-00UT       2.33         2.00         3.33         \n\nRationale: G1 (Minor) or greater geomagnetic storms are likely on 01 Jan\ndue to potential -CH HSS influence. No significant transient or\nrecurrent solar wind features are forecast.\n\nB. NOAA Solar Radiation Activity Observation and Forecast\n\nSolar radiation, as observed by NOAA GOES-18 over the past 24 hours, was\nbelow S-scale storm level thresholds.\n\nSolar Radiation Storm Forecast for Jan 01-Jan 03 2027\n\n              Jan 01  Jan 02  Jan 03\nS1 or greater    1%      1%      1%\n\nRationale: No S1 (Minor) or greater solar radiation storms are expected.\nNo significant active region activity favorable for radiation storm\nproduction is forecast.\n\nC. NOAA Radio Blackout Activity and Forecast\n\nNo radio blackouts were observed over the past 24 hours.\n\nRadio Blackout Forecast for Jan 01-Jan 03 2027\n\n              Jan 01        Jan 02        Jan 03\nR1-R2            5%            5%            5%\nR3 or greater    1%            1%            1%\n\nRationale: No R1 (Minor) or greater radio blackouts are expected. No\nsignificant active region flare activity is forecast.\n"
   }
 }
